@@ -3,10 +3,10 @@
 - Layer: Layer, we wrap the video into a layer, adding a video or picture is a layer.
 ### ConcatComposition class
 - Means: concat video and picture. The total duration of the splicing of pictures and videos is used as the duration of the final exported video. The container has 3 layer classifications, namely: background layer, concat layer, and overlay layer. ˙
-- Background layer: Add a background layer to the container as a whole, support: color background, picture background, if you want to set different backgrounds for different layers, you can use the canvas/background function of the layer to set them separately;
+- **Background layer**: Add a background layer to the container as a whole, support: color background, picture background, if you want to set different backgrounds for different layers, you can use the canvas/background function of the layer to set them separately;
 
 - **Concat layer**: Concat the picture and video selected by the user together. It can be added before the start, or inserted during the preview process, can be inserted at a specified time point, can be copied, can be deleted, and the front and back positions of each layer can be adjusted, Support gesture adjustment, support various methods of parent layer.
-- Overlay layer: On top of the concat layer, multiple other layers are superimposed on top and bottom. For example, overlay watermark, overlay text, overlay animation, etc. These are called overlay types. The layer can be adjusted up and down. Set the display start time point, you can set the display duration; can be superimposed, can be deleted, support gestures, rotate, move, zoom, filter mosaic, etc., and can perform all methods of the parent layer.
+- **Overlay layer**: On top of the concat layer, multiple other layers are superimposed on top and bottom. For example, overlay watermark, overlay text, overlay animation, etc. These are called overlay types. The layer can be adjusted up and down. Set the display start time point, you can set the display duration; can be superimposed, can be deleted, support gestures, rotate, move, zoom, filter mosaic, etc., and can perform all methods of the parent layer.
 
 ### add videos and pictures
 - At present, most video editing is concat editing. For example, if you select a few videos and a few pictures, put the video first and the picture behind, and arrange concat into a final video.
